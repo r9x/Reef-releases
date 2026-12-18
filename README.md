@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" width="140" alt="Reef logo">
+  <img src="assets/reef-logo.png" width="140" alt="Reef logo">
 </p>
 
 <h1 align="center">Reef</h1>
@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <img src="assets/voice-fx.png" width="100%" alt="Reef's voice changer">
+  <img src="assets/reef-voice-fx.png" width="100%" alt="Reef's voice changer">
 </p>
 
 ## Download
@@ -64,7 +64,7 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 - Hotkeys, a tray icon, and start with Windows.
 
 <p align="center">
-  <img src="assets/mic-studio.png" width="100%" alt="Reef's Mic Studio">
+  <img src="assets/reef-mic-studio.png" width="100%" alt="Reef's Mic Studio">
 </p>
 
 ## System requirements
