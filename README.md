@@ -43,6 +43,7 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 - **Play any app into your mic**: a browser, Spotify, a game or anything else.
 - Separate volumes for **what your friends hear** and **what you hear**.
 - Send a whole sound device, or only one separate browser window.
+- **Advanced mode**: pick a speaker for each app, for example Spotify on your speakers and the rest on your headset.
 
 ### Mic Studio
 - **AI noise removal** that runs on your PC. **Strong** removes keyboard, mouse clicks, fans and room noise; **Light** uses less CPU.
