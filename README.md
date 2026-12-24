@@ -52,7 +52,7 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 - Record 8 seconds and hear what your friends hear.
 
 ### Voice FX
-- **27 voices**: Demon, Robot, Monster, Dark lord, Helium, Whisper, Synth, 8-bit, Stadium, Girl, Anime girl and more.
+- **60 voices**: Auto-tune, Demon, Robot, Monster, Dark lord, Helium, Whisper, Reverse, Goat, Zombie, Dragon, Stadium, Girl, Anime girl and more.
 - **EARRAPE** button, on hold or locked.
 - Push-to-talk and push-to-mute.
 
