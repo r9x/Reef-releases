@@ -59,6 +59,7 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 ### Soundboard
 - Play sounds to your friends with hotkeys.
 - **Trim** each sound and set its volume.
+- **Save clip**: save the last 5 to 120 seconds, mute or lower each app or your own voice, cut it, and add it to the Soundboard.
 
 ### More
 - English and Arabic.
