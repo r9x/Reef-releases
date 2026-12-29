@@ -98,6 +98,7 @@ Your voice is processed on your PC and never uploaded. Reef only goes online to 
 | [Dear ImGui](https://github.com/ocornut/imgui) | The interface | MIT |
 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Strong noise removal | MIT / Apache 2.0 |
 | [RNNoise](https://github.com/xiph/rnnoise) | Light noise removal, voice detection | BSD-3-Clause |
+| [OctopusEAX](https://github.com/ALMASONYH/OctopusEAX) | Sound Blaster rooms | MIT |
 
 The full license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and in the app under **Settings > About > Open-source licenses**.
 
