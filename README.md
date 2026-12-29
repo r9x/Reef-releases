@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Your mic, your apps and your sounds, mixed into one virtual microphone.</b><br>
-  Voice changer, strong noise removal, a 10-band EQ and a soundboard, in one light app for Windows.
+  Voice changer, strong noise removal, a 10-band EQ, a soundboard, a piano and a guitar, in one light app for Windows.
 </p>
 
 <p align="center">
@@ -52,7 +52,8 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 - Record 8 seconds and hear what your friends hear.
 
 ### Voice FX
-- **60 voices**: Auto-tune, Demon, Robot, Monster, Dark lord, Helium, Whisper, Reverse, Goat, Zombie, Dragon, Stadium, Girl, Anime girl and more.
+- **79 voices**: Auto-tune, Demon, Robot, Monster, Dark lord, Helium, Whisper, Reverse, Goat, Zombie, Dragon, Stadium, Girl, Anime girl, Parrot, Sitcom and more.
+- **15 Sound Blaster rooms**: Haunted Cavern, Cathedral, Concert Hall, Bathroom and more, like the effects of the Sound Blaster Live! 24-bit. Use them on your mic or on any app, as strong as you like. No sound card needed.
 - **EARRAPE** button, on hold or locked.
 - Push-to-talk and push-to-mute.
 
@@ -61,7 +62,16 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 - **Trim** each sound and set its volume.
 - **Save clip**: save the last 5 to 120 seconds, mute or lower each app or your own voice, cut it, and add it to the Soundboard.
 
+### Instruments
+- Play a **piano** or a **guitar** live to your friends, with the mouse or your keyboard.
+- The guitar has 10 chords on the number keys. Drag across the strings to strum, or click any fret.
+
+<p align="center">
+  <img src="assets/reef-instruments.png" width="100%" alt="Reef's piano">
+</p>
+
 ### More
+- 27 themes, dark and light.
 - English and Arabic.
 - Hotkeys, a tray icon, and start with Windows.
 
