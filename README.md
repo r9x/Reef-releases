@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Your mic, your apps and your sounds, mixed into one virtual microphone.</b><br>
-  Voice changer, strong noise removal, a 10-band EQ, a soundboard, a piano and a guitar, in one light app for Windows.
+  Voice changer, strong noise removal, a 10-band EQ, a soundboard and 12 instruments, in one light app for Windows.
 </p>
 
 <p align="center">
@@ -63,7 +63,8 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 - **Save clip**: save the last 5 to 120 seconds, mute or lower each app or your own voice, cut it, and add it to the Soundboard.
 
 ### Instruments
-- Play a **piano** or a **guitar** live to your friends, with the mouse or your keyboard.
+- Play **12 instruments** live to your friends, with the mouse or your keyboard: piano, guitar, oud, qanun, violin, ney, trumpet, saxophone, organ, air horn, drums and darbuka.
+- Quarter tones for the oud, qanun, violin and ney.
 - The guitar has 10 chords on the number keys. Drag across the strings to strum, or click any fret.
 
 <p align="center">
