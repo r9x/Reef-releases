@@ -64,11 +64,12 @@ In Discord's **Voice & Video** settings, turn off **Noise Suppression (Krisp)**,
 
 ### Instruments
 - Play **12 instruments** live to your friends, with the mouse or your keyboard: piano, guitar, oud, qanun, violin, ney, trumpet, saxophone, organ, air horn, drums and darbuka.
+- **Learn a melody** on each of them: listen to it, then copy it note by note. The next note turns yellow and waits for you.
 - Quarter tones for the oud, qanun, violin and ney.
 - The guitar has 10 chords on the number keys. Drag across the strings to strum, or click any fret.
 
 <p align="center">
-  <img src="assets/reef-instruments.png" width="100%" alt="Reef's piano">
+  <img src="assets/reef-instruments.png" width="100%" alt="Reef's oud with a melody to learn">
 </p>
 
 ### More
